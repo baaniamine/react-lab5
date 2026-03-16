@@ -19,17 +19,8 @@ Ce projet suit le TP React des captures fournies.
 - `src/UtilisateurContext.js`
 - `src/Profil.js`
 
-## Lancer le projet
+## Demo
 
-Le projet tourne sur le port `3000`.
+https://github.com/user-attachments/assets/5f3fc542-baa9-4da3-900d-d5300d5bc06d
 
-```powershell
-npm install
-npm start
-```
 
-## Scripts
-
-- `npm start`
-- `npm run build`
-- `npm test`
