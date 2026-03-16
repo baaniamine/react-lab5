@@ -1,35 +1,15 @@
-# Lab 5 React - Formulaires et Contexte
+# React Lab 5
 
-Application React realisee a partir du TP fourni. Le projet montre pas a pas :
+Ce projet suit le TP React des captures fournies.
 
-- un formulaire controle avec `useState`
-- un formulaire non controle avec `useRef`
-- le partage d'etat entre un parent et un enfant
-- l'utilisation de `createContext` et `useContext`
+## Contenu du TP
 
-## Lancement local
+- formulaire controle avec `useState`
+- formulaire non controle avec `useRef`
+- partage d'etat entre parent et enfant
+- contexte React avec `createContext` et `useContext`
 
-Le projet est configure pour tourner sur le port `3000`.
-
-```powershell
-npm install
-npm start
-```
-
-Si les dependances existent deja localement, `npm start` suffit.
-
-## Etapes implementees
-
-1. creation de la base React
-2. composant `FormulaireControle`
-3. composant `FormulaireNonControle`
-4. integration des formulaires dans `App.js`
-5. composant `TemperatureInput`
-6. composant `TemperatureConvertor`
-7. creation de `UtilisateurContext`
-8. composant `Profil` consomme via un `Provider`
-
-## Structure principale
+## Fichiers principaux
 
 - `src/App.js`
 - `src/FormulaireControle.js`
@@ -38,6 +18,15 @@ Si les dependances existent deja localement, `npm start` suffit.
 - `src/TemperatureConvertor.js`
 - `src/UtilisateurContext.js`
 - `src/Profil.js`
+
+## Lancer le projet
+
+Le projet tourne sur le port `3000`.
+
+```powershell
+npm install
+npm start
+```
 
 ## Scripts
 

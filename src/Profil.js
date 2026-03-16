@@ -9,34 +9,17 @@ function Profil() {
     setUtilisateur({ nom: '', connecte: false });
   };
 
-  const reconnexion = () => {
-    setUtilisateur({ nom: 'Alice', connecte: true });
-  };
-
   return (
-    <div className="profile-card">
+    <div>
       {utilisateur.connecte ? (
         <>
-          <p className="profile-status">Connecte</p>
-          <h3>Bienvenue, {utilisateur.nom}</h3>
-          <p className="helper-copy">
-            Ce bouton modifie l'etat global fourni par le contexte.
-          </p>
-          <button type="button" onClick={deconnexion}>
+          <p>Bienvenue, {utilisateur.nom}</p>
+          <button onClick={deconnexion}>
             Se deconnecter
           </button>
         </>
       ) : (
-        <>
-          <p className="profile-status profile-status--off">Non connecte</p>
-          <h3>Veuillez vous connecter.</h3>
-          <p className="helper-copy">
-            Cliquez ci-dessous pour remettre l'utilisateur dans le contexte.
-          </p>
-          <button type="button" onClick={reconnexion}>
-            Se reconnecter
-          </button>
-        </>
+        <p>Veuillez vous connecter.</p>
       )}
     </div>
   );

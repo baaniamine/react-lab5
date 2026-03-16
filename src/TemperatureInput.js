@@ -1,14 +1,11 @@
 function TemperatureInput({ temperature, onTemperatureChange }) {
   return (
-    <label className="field-group">
-      <span>Temperature en degres Celsius</span>
-      <input
-        type="number"
-        value={temperature}
-        onChange={(event) => onTemperatureChange(event.target.value)}
-        placeholder="Temperature en C"
-      />
-    </label>
+    <input
+      type="number"
+      value={temperature}
+      onChange={(e) => onTemperatureChange(e.target.value)}
+      placeholder="Temperature C"
+    />
   );
 }
 
